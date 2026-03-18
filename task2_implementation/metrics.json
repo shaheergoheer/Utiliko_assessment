@@ -1,0 +1,54 @@
+{
+  "roc_auc": 0.932,
+  "precision": 0.7893,
+  "recall": 0.9104,
+  "f1": 0.8455,
+  "best_cv_roc_auc": 0.9359,
+  "best_params": {
+    "n_estimators": 350,
+    "max_depth": 3,
+    "learning_rate": 0.02137090038613987,
+    "subsample": 0.8592131054283133,
+    "colsample_bytree": 0.6646380042752725,
+    "min_child_weight": 9,
+    "reg_alpha": 1.331123146205841e-06,
+    "reg_lambda": 0.09189875181491863,
+    "use_label_encoder": false,
+    "eval_metric": "logloss",
+    "random_state": 42
+  },
+  "train_size": 4000,
+  "test_size": 1000,
+  "confusion_matrix": [
+    [
+      376,
+      122
+    ],
+    [
+      45,
+      457
+    ]
+  ],
+  "top5_features": [
+    {
+      "feature": "stage_ordinal",
+      "mean_abs_shap": 1.1894320249557495
+    },
+    {
+      "feature": "stage_age_days",
+      "mean_abs_shap": 1.1271737813949585
+    },
+    {
+      "feature": "total_meetings",
+      "mean_abs_shap": 0.9601157903671265
+    },
+    {
+      "feature": "source_Referral",
+      "mean_abs_shap": 0.7111260294914246
+    },
+    {
+      "feature": "last_activity_days_ago",
+      "mean_abs_shap": 0.5614411234855652
+    }
+  ]
+}
